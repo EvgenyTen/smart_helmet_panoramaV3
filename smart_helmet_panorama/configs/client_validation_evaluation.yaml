@@ -1,0 +1,7 @@
+dataset_root: data/synthetic/capture_0099
+demo_root: data/demo
+reconstruction_config: configs/client_reconstruction.yaml
+output: artifacts/client_validation/evaluation_summary.csv
+per_capture_output: artifacts/client_validation/evaluation_per_capture.csv
+runtime_figure: artifacts/client_validation/runtime_comparison.png
+modes: [mapping, orb, pretrained_ai, proposed_seam_off, proposed_seam_on]

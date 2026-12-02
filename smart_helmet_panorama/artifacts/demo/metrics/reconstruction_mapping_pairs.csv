@@ -1,0 +1,8 @@
+pair,matches,inlier_ratio,median_residual_error_px,pre_alignment_residual_px,ai_activated,ai_matcher_unavailable,status
+C1-C2,0,,,,False,,completed
+C2-C3,0,,,,False,,completed
+C3-C4,0,,,,False,,completed
+C4-C5,0,,,,False,,completed
+C5-C6,0,,,,False,,completed
+C6-C7,0,,,,False,,completed
+C7-C1,0,,,,False,,completed

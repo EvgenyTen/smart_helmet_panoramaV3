@@ -1,0 +1,3 @@
+measurement,method,runtime_ms
+1,Direct calculation,1579.323899999963
+1,Pre-calculated LUT,166.6235999999799

@@ -1,0 +1,16 @@
+panorama: {width: 1400, height: 700}
+artifact_root: artifacts/demo
+camera_config: configs/cameras.yaml
+maps_dir: artifacts/demo/maps
+residual_checkpoint: artifacts/demo/checkpoints/best_model.pt
+residual_threshold_px: 5.0
+minimum_matches: 8
+device: auto
+adaptive_seam: true
+seam_weights: {colour: 1.0, gradient: 0.4, alignment: 0.2, feature: 0.0}
+photometric: {enabled: false, per_channel: true, gain_limits: [0.98, 1.02]}
+blend: feather
+multiband_levels: 1
+maximum_correction_magnitude_px: 2.0
+local_warp_strength: 0.2
+seam_width_px: 21

@@ -1,0 +1,7 @@
+capture_id,category,split,path,seed
+capture_demo_0001,demo,test,data/demo/capture_demo_0001,42
+capture_demo_0002,demo,val,data/demo/capture_demo_0002,42
+capture_demo_0003,demo,train,data/demo/capture_demo_0003,42
+capture_demo_0004,demo,train,data/demo/capture_demo_0004,42
+capture_demo_0005,demo,train,data/demo/capture_demo_0005,42
+capture_demo_0006,demo,train,data/demo/capture_demo_0006,42

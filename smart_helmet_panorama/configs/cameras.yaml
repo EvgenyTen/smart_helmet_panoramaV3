@@ -1,0 +1,17 @@
+schema_version: 1
+calibration_dir: data/calibration
+output: configs/cameras_calibrated.yaml
+checkerboard:
+  inner_corners: [9, 6]
+  square_size_m: 0.025
+side_ring_pairs:
+  - [C1, C2]
+  - [C2, C3]
+  - [C3, C4]
+  - [C4, C5]
+  - [C5, C6]
+  - [C6, C7]
+  - [C7, C1]
+# Populate only from measured calibration/verified physical field-of-view overlap.
+zenith_pairs: []
+
